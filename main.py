@@ -33,8 +33,8 @@ def play_room():
 
         print("3. Look at the window")
 
-
-        choice = input("Choose 1, 2, or 3: ")
+        print("4. Ask for a hint")
+        choice = input("Choose 1, 2, 3, or 4: ")
 
 
         if choice == "1":
@@ -80,6 +80,13 @@ def play_room():
             print()
 
             print("The window is too high to reach.")
+
+
+        elif choice == "4":
+
+            print()
+
+            print("Hint: sometimes, important things are hidden in unexpected places.")
 
 
         else:
